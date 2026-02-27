@@ -1,0 +1,19 @@
+# Ignore WordPress core
+wp-admin/
+wp-includes/
+
+# Ignore uploads
+wp-content/uploads/
+
+# Ignore config with secrets
+wp-config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
